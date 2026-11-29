@@ -277,7 +277,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 1: Title screen, main menu and player name
 
 <p align="center">
-  <img src="static/01_title_menu.png" alt="Title screen, main menu and player name" width="600">
+  <img src="static/static/01_title_menu.png" alt="Title screen, main menu and player name" width="600">
 </p>
 
 - **Pixel logo:** the rainbow "JAVA-LETTE" title is drawn in the terminal with colored blocks (`PixelArt` class).
