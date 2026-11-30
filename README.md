@@ -218,29 +218,6 @@ JAVA-LETTE/
 
 ---
 
-## 🧩 UML Class Diagram
-
-The diagram shows every class with its attributes (name: type), methods (parameters and return types), access modifiers (`+` public, `-` private, underline = static), and the relationships between classes.
-
-<p align="center">
-  <img src="static/static/uml.png" alt="UML class diagram of Java-lette" width="900">
-</p>
-
-| Close-up | Image |
-|---|---|
-| Core game classes | [static/uml_core.png](static/static/uml_core.png) |
-| Display classes (`ConsoleUI`, `PixelArt`) | [static/uml_display.png](static/static/uml_display.png) |
-
-**Relationships:**
-
-- **Inheritance:** `Player` and `Instructor` extend the abstract `User` class.
-- **Composition:** `GameController` owns a `Revolver`, a `QuizManager` and an `Instructor`; `QuizManager` owns its list of `Question` objects (0..*).
-- **Aggregation:** `GameController` keeps a reference to the current `Player` (0..1), and a new `Player` is created for each game.
-- **Association:** `Instructor` holds a reference to the `QuizManager`.
-- **Dependency:** `Main` creates `GameController`; `GameController`, `Player` and `Instructor` use `ConsoleUI`; `ConsoleUI` and `PixelArt` use each other; `ConsoleUI` and `PixelArt` take `Revolver`, `Player` and `Question` as parameters.
-
----
-
 ## 🖥️ How to Run the Program
 
 **Prerequisites:**
