@@ -223,13 +223,13 @@ JAVA-LETTE/
 The diagram shows every class with its attributes (name: type), methods (parameters and return types), access modifiers (`+` public, `-` private, underline = static), and the relationships between classes.
 
 <p align="center">
-  <img src="static/uml.png" alt="UML class diagram of Java-lette" width="900">
+  <img src="static/static/uml.png" alt="UML class diagram of Java-lette" width="900">
 </p>
 
 | Close-up | Image |
 |---|---|
-| Core game classes | [static/uml_core.png](static/uml_core.png) |
-| Display classes (`ConsoleUI`, `PixelArt`) | [static/uml_display.png](static/uml_display.png) |
+| Core game classes | [static/uml_core.png](static/static/uml_core.png) |
+| Display classes (`ConsoleUI`, `PixelArt`) | [static/uml_display.png](static/static/uml_display.png) |
 
 **Relationships:**
 
@@ -288,7 +288,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 2: Welcome message and game initialization
 
 <p align="center">
-  <img src="static/02_init_cylinder.png" alt="Welcome message and game initialization" width="600">
+  <img src="static/static/02_init_cylinder.png" alt="Welcome message and game initialization" width="600">
 </p>
 
 - **Initializing box:** the starting state, 5 lives (`<3`) and a score of 0.
@@ -299,7 +299,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 3: Round header, lives and a quiz question
 
 <p align="center">
-  <img src="static/03_round_question.png" alt="Round header, lives and a quiz question" width="600">
+  <img src="static/static/03_round_question.png" alt="Round header, lives and a quiz question" width="600">
 </p>
 
 - **ROUND 1/21:** the current round out of the total number of questions in the question bank.
@@ -311,7 +311,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 4: Correct answer
 
 <p align="center">
-  <img src="static/04_correct.png" alt="Correct answer" width="600">
+  <img src="static/static/04_correct.png" alt="Correct answer" width="600">
 </p>
 
 - **Green pixel checkmark and CORRECT!:** the answer is right.
@@ -320,7 +320,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 5: Risk meter after several empty clicks
 
 <p align="center">
-  <img src="static/05_risk_100.png" alt="Risk meter after several empty clicks" width="600">
+  <img src="static/static/05_risk_100.png" alt="Risk meter after several empty clicks" width="600">
 </p>
 
 - **ROUND 7, LIVES 5/5, SCORE 10:** only one answer was correct, but no life was lost because the earlier wrong answers landed on empty chambers.
@@ -329,7 +329,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 6: Wrong answer and danger warning
 
 <p align="center">
-  <img src="static/06_wrong_danger.png" alt="Wrong answer and danger warning" width="600">
+  <img src="static/static/06_wrong_danger.png" alt="Wrong answer and danger warning" width="600">
 </p>
 
 - **Pixel red X and WRONG!:** the answer was incorrect, and the correct answer is shown so the player can learn from it.
@@ -339,7 +339,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 7: Trigger pull and revolver cylinder
 
 <p align="center">
-  <img src="static/07_trigger_pull.png" alt="Trigger pull and revolver cylinder" width="600">
+  <img src="static/static/07_trigger_pull.png" alt="Trigger pull and revolver cylinder" width="600">
 </p>
 
 - **"The revolver is raised... Finger on the trigger...":** suspense messages that appear one dot at a time.
@@ -349,7 +349,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 8: BANG: the player is hit
 
 <p align="center">
-  <img src="static/08_bang.png" alt="BANG: the player is hit" width="600">
+  <img src="static/static/08_bang.png" alt="BANG: the player is hit" width="600">
 </p>
 
 - **Pixel BANG:** shown when the fired chamber holds the bullet.
@@ -359,7 +359,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 9: Game over
 
 <p align="center">
-  <img src="static/09_game_over.png" alt="Game over" width="600">
+  <img src="static/static/09_game_over.png" alt="Game over" width="600">
 </p>
 
 - **Pixel GAME OVER and skull:** shown when lives reach 0. The game also ends when every question has been answered ("Game Cleared").
@@ -367,7 +367,7 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ### Screen 10: Final results and performance rank
 
 <p align="center">
-  <img src="static/10_final_results.png" alt="Final results and performance rank" width="600">
+  <img src="static/static/10_final_results.png" alt="Final results and performance rank" width="600">
 </p>
 
 - **FINAL RESULTS:** player, rounds played (3 correct + 14 wrong = 17), times shot, accuracy (3 of 17 = 18%) and final score (3 × 10 = 30).
@@ -436,16 +436,16 @@ These screenshots were taken from Java-lette running in the VS Code terminal. Th
 ## ✨ Authors & Credits
 
 <p align="center">
-  <img src="static/team.png" alt="The Clique - Team 13 pixel portraits" width="720">
+  <img src="static/static/team.png" alt="The Clique - Team 13 pixel portraits" width="720">
 </p>
 
 **Team 13 — The Clique** (CS-2102)
 
 | | Name | SR-Code | Role | GitHub |
 |---|---|---|---|---|
-| <img src="static/andrea.png" width="90" alt="Andrea"> | **Ma. Mikaella Andrea R. Cesa** | 25-03885 | Quiz system data handling: question bank, random selection, answer validation, input handling | Andrea Cesa |
-| <img src="static/jasmine.png" width="90" alt="Jasmine"> | **Jasmine Gaile M. Lajara** | 25-05732 | Game flow and interface: `GameController`, console screens, scoring display, rank, integration, documentation | Yumeko |
-| <img src="static/reign.png" width="90" alt="Reign"> | **Reign C. Marquez** | 25-09651 | Core game and OOP structure: `Revolver`, `Player`, OOP principles, testing | 25-09651 |
+| <img src="static/static/andrea.png" width="90" alt="Andrea"> | **Ma. Mikaella Andrea R. Cesa** | 25-03885 | Quiz system data handling: question bank, random selection, answer validation, input handling | Andrea Cesa |
+| <img src="static/static/jasmine.png" width="90" alt="Jasmine"> | **Jasmine Gaile M. Lajara** | 25-05732 | Game flow and interface: `GameController`, console screens, scoring display, rank, integration, documentation | Yumeko |
+| <img src="static/static/reign.png" width="90" alt="Reign"> | **Reign C. Marquez** | 25-09651 | Core game and OOP structure: `Revolver`, `Player`, OOP principles, testing | 25-09651 |
 
 *Pixel-art portraits drawn in the same style as the game.*
 
